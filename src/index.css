@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "Archivo Narrow Italic";
+  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-Italic-VariableFont_wght.ttf")
+    format("truetype-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Archivo Narrow";
+  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-VariableFont_wght.ttf")
+    format("truetype-variations");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+
+  font-style: normal;
+}
+
+:root {
+    --primary: #4CAF50;
+    --secondary: #fff;
+    --tertiary: #f0f0f0;
+    --text-primary: black;
+    --text-secondary: white;
+    --text-tertiary: #f0f0f0;
+    --title: 50px;
+    --subtitle: 40px;
+    --text: 25px;
+    --archivo-narrow: 'Archivo Narrow';
+    --archivo-narrow-italic: 'Archivo Narrow Italic';
+
+    @media (max-width: 1024px) {
+        font-size: 16px;
+    }
+}
+

@@ -1,0 +1,16 @@
+.hero {
+    background: linear-gradient(to top right, var(--secondary), var(--primary));
+    color: white;
+    padding: 16px;
+    font-family: var(--archivo-narrow);
+}
+
+.hero-title {
+    font-size: var(--title);
+    margin: 0;
+}
+
+.hero-action {
+    display: flex;
+    justify-content: end;
+}

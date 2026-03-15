@@ -1,0 +1,10 @@
+.text-input {
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 16px;
+}
+.text-input:focus {
+    border-color: var(--primary);
+    outline: none;
+}

@@ -1,0 +1,39 @@
+.socials {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.social {
+    background: var(--primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 16px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-family: var(--archivo-narrow);
+    border: 1px solid transparent;
+}
+
+/* NavLink style: start*/
+a.active {
+  color: white;
+}
+
+a.active:hover {
+  border-bottom: transparent;
+}
+
+a.pending {
+  animation: pulse 1s infinite;
+}
+
+a.transitioning {
+  /* css transition is running */
+}
+/* NavLink style: stop*/

@@ -1,0 +1,21 @@
+.newsletter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-family: var(--archivo-narrow);
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 16px;
+}
+
+.text-input {
+    font: var(--archivo-narrow);
+}
