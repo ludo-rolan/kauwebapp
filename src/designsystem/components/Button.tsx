@@ -3,15 +3,15 @@ import './button.css';
 
 type ButtonType = "submit" | "button" | "reset" | undefined;
 
-const Button = (props: { type: ButtonType, text: string, onClick: () => void }) => {
+const Button = (props: { type: ButtonType, text: string, className: string, onClick: () => void }) => {
 
-    const { type, text, onClick } = props;
+    const { type, text, className, onClick } = props;
 
     return (
         <button
             type={type}
             onClick={onClick}
-            className="button">
+            className={"button " + className}>
             {text}
         </button>
     );

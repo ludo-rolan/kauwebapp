@@ -1,9 +1,17 @@
 .text-input {
-    border: 1px solid transparent;
+    background: #f9f9f9;
+    border: 1px solid black;
     border-radius: 4px;
     padding: 8px;
-    font-size: 16px;
+    caret-color: green;
 }
+
+.md-text-input {
+    width: 300px;
+    height: 40px;
+    font-size: 24px;
+}
+
 .text-input:focus {
     border-color: var(--primary);
     outline: none;

@@ -1,48 +1,83 @@
-/* navbar */
+.navgroup {
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 100%;
-    background: linear-gradient(to top right, lightgreen, orange);
-    font-family: var(--archivo-narrow);
-    padding: 8px 16px;
-    border-radius: 8px;
-    margin-block-end: 8px;
+  background-color: #012114;
+  font: 1.5rem var(--archivo-narrow);
+  padding-inline: 10px;
 }
 
-.navlist {
-    list-style-type: none;
-    display: flex;
-    justify-content: space-between;
-    padding: 0;
-    width: 200px;
+.menu, .logogroup, .menucontainer, .menulist, .menuitem, .toolsgroup,
+.brand {
+  display: flex;
+  align-items: center;
+  font-size: medium;
 }
 
-.navitem {
-    text-decoration: none;
-    color: black;
-    border: 1px solid transparent;
+.brand {
+  justify-content: space-between;
+  padding-top: 16px;
+  color: var(--text-secondary);
+  cursor: pointer;
 }
 
-.navitem:hover {
-    border-bottom: 1px solid black;
+.enterprisename {
+  font-size: medium;
+  color: #55b590;
 }
 
-/* NavLink style: start*/
-a.active {
-  color: white;
+.socialmedia {}
+
+.menu {
+  justify-content: space-between;
 }
 
-a.active:hover {
-  border-bottom: transparent;
+.menucontainer {
+  text-decoration: none;
+  list-style: none;
+  padding: 0;
+  gap: 24px;
 }
 
-a.pending {
-  animation: pulse 1s infinite;
+.menulist {
+  padding: 0;
+  gap: 24px;
 }
 
-a.transitioning {
-  /* css transition is running */
+.menuitem {
+  justify-content: space-between;
+  cursor: pointer;
 }
-/* NavLink style: stop*/
+
+.toolsgroup {
+  color: var(--text-secondary);
+  gap: 16px;
+}
+
+.closeimage {
+  width: 24px;
+  height: 18px;
+  margin-left: 8px;
+}
+
+.menuimage {
+  width: 34px;
+  height: auto;
+  margin-left: 8px;
+}
+
+@media screen and (max-width: 430px) {
+  .closeimage {
+    width: 12px;
+    height: 9px;
+  }
+
+  .menuimage {
+    width: 17px;
+    height: auto;
+  }
+}

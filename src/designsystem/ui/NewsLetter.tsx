@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import './newsletter.css';
 import TextInput from '../components/TextInput';
 import { Form, useNavigate } from 'react-router';
@@ -7,6 +7,7 @@ import Button from '../components/Button';
 const NewsLetter = () => {
 
     const navigate = useNavigate();
+    const [newsLetterEmail, setNewsLetterEmail] = useState("");
 
     return (
         <section className='newsletter'>
@@ -15,14 +16,24 @@ const NewsLetter = () => {
                 navigate('/blog');
             }}>
                 <div className='newsletter-form'>
-                    <div className="newsletter-title">
-                        <h2 className='newsletter-title'>Subscribe to our newsletter</h2>
-                    </div>
-                    <div className="newsletter-email">
-                        <TextInput name='email' placeholder='Enter your email' />
-                    </div>
-                    <div className="newsletter-subscription">
-                        <Button type='submit' text='Subscribe' onClick={() => { }} />
+                    <h1 className='newsletter-text'>NewsLetter</h1>
+                    <div className="newslettergroup">
+                        <div className="newsletter-title">
+                            <h2 className='newsletter-title'>Subscribe to our newsletter</h2>
+                        </div>
+                        <div className="newsletter-email">
+                            <TextInput
+                                name='email'
+                                placeholder='Enter your email'
+                                className='md-text-input' />
+                        </div>
+                        <div className="newsletter-subscription">
+                            <Button
+                                type='submit'
+                                text='Subscribe'
+                                className=''
+                                onClick={() => { }} />
+                        </div>
                     </div>
                 </div>
             </Form>

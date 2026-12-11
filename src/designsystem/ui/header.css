@@ -1,0 +1,27 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.ads {
+    background: var(--ads);
+    color: var(--text-primary);
+    font-family: var(--archivo-narrow);
+    font-size: 1rem;
+    padding: 16px;
+    text-align: center;
+}
+
+.event {
+    text-decoration: underline;
+    color: var(--text-primary);
+}
+
+@media screen and (max-width: 430px) {
+    .header {
+        padding-inline: 8px;
+    }
+}

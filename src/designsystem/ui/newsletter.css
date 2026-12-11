@@ -1,11 +1,9 @@
 .newsletter {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #f9f9f9;
+    background: var(--primary);
+    color: var(--text-secondary);
     padding: 40px 20px;
     text-align: center;
-    border-radius: 8px;
+    border-radius: 0px 0px 8px 8px;
     font-family: var(--archivo-narrow);
 }
 
@@ -16,6 +14,27 @@
     gap: 16px;
 }
 
-.text-input {
+.textinput {
     font: var(--archivo-narrow);
+    background-color: black;
+    color: var(--text-secondary);
+    border: 1px solid white;
+    border-radius: 8px;
+    padding-inline: 16px;
+    margin-block-end: 16px;
+}
+
+.textinput:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+@media screen and (max-width: 430px) {
+    .newsletter {
+        display: block;
+    }
+
+    .newsletter-form {
+        display: block;
+    }
 }

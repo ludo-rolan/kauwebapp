@@ -1,0 +1,61 @@
+.partnership {
+    font: 1rem var(--archivo-narrow);
+    color: var(--text-secondary);
+    background: transparent;
+}
+
+.partnershipgroup {
+    color: black;
+}
+
+.trustwords {
+    margin-left: 16px;
+}
+
+.trustedby {
+    margin: 0px;
+    border: 1px solid transparent;
+    display: flex;
+    overflow-x: hidden;
+    background: black;
+}
+
+.trusted-by::-webkit-scrollbar {
+    display: none;
+}
+
+.partners {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    animation: scroll 30s linear infinite;
+    padding-right: 8px;
+}
+
+.partner {
+    flex: 0 0 160px;
+    height: 32px;
+    text-align: center;
+    align-content: center;
+    font: 1rem var(--archivo-narrow);
+    color: var(--secondary);
+}
+
+/* Optional: Pause on hover */
+.trustedby:hover .partners {
+    animation-play-state: paused;
+}
+
+/* Keyframe animation */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+        /* Start position */
+    }
+
+    100% {
+        /* Translate by 50% of the inner container width (the width of one set of content) */
+        transform: translateX(-100%);
+    }
+}

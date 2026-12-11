@@ -1,7 +1,6 @@
 @font-face {
   font-family: "Archivo Narrow Italic";
-  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-Italic-VariableFont_wght.ttf")
-    format("truetype-variations");
+  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-Italic-VariableFont_wght.ttf") format("truetype-variations");
   font-weight: 125 950;
   font-stretch: 75% 125%;
 
@@ -10,8 +9,7 @@
 
 @font-face {
   font-family: "Archivo Narrow";
-  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-VariableFont_wght.ttf")
-    format("truetype-variations");
+  src: url("assets/fonts/Archivo_Narrow/ArchivoNarrow-VariableFont_wght.ttf") format("truetype-variations");
   font-weight: 125 950;
   font-stretch: 75% 125%;
 
@@ -19,20 +17,69 @@
 }
 
 :root {
-    --primary: #4CAF50;
-    --secondary: #fff;
-    --tertiary: #f0f0f0;
-    --text-primary: black;
-    --text-secondary: white;
-    --text-tertiary: #f0f0f0;
-    --title: 50px;
-    --subtitle: 40px;
-    --text: 25px;
-    --archivo-narrow: 'Archivo Narrow';
-    --archivo-narrow-italic: 'Archivo Narrow Italic';
+  --ads: orange;
+  /* --primary: olive; */
+  --primary: #012114;
+  --secondary: #fff;
+  --tertiary: #f0f0f0;
+  --text-primary: black;
+  --text-secondary: white;
+  --text-tertiary: #f0f0f0;
+  --title: 50px;
+  --subtitle: 40px;
+  --text: 25px;
+  --archivo-narrow: 'Archivo Narrow';
+  --archivo-narrow-italic: 'Archivo Narrow Italic';
 
-    @media (max-width: 1024px) {
-        font-size: 16px;
-    }
+  /* carousel dimensions */
+  --carousel-xl: 720px;
+  --carousel-md: 560px;
+  --carousel-sm: 480px;
+  /* --carousel-page-color: radial-gradient(
+        at top right, 
+        color-mix(in srgb, rgba(173, 216, 230, 0.358) 50%, rgba(153, 205, 50, 0.373) 50%) 100%, 
+        color-mix(in srgb, rgba(50, 205, 50, 0.5) 50%, rgba(0, 255, 0, 0.342) 50%) 0%
+    ); */
+  --carousel-even-page-color: #ffd69d;
+  --usecases-bg: color-mix(olivedrab 50%, olive 10%);
+  --light-bg: rgba(255, 255, 255, 0.5); 
+  --lighter-bg: rgba(255, 255, 255, 0.3);
+
+  scrollbar-width: none;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
 }
 
+body {
+  padding: 0;
+  margin: 0;
+  /* background-color: black; */
+}
+
+#root {
+  /* background: radial-gradient(at 50% 0, color-mix(green 10%, black 90%) 40%, color-mix(black, green) 70%); */
+  /* background: radial-gradient(at 50% 0, color-mix(green 10%, white 90%) 40%, color-mix(white, green) 70%) */
+  /* background: linear-gradient(to bottom,
+      color-mix(rgb(82, 167, 246) 85%, rgb(255, 175, 175) 10%),
+      color-mix(saddlebrown 90%, black 90%),
+      color-mix(saddlebrown 40%, sandybrown 70%),
+      color-mix(olive 40%, olivedrab 70%)); */
+  /* background: linear-gradient(color-mix(black, olivedrab), rgb(97, 75, 34), rgb(72, 72, 10), olive); */
+  /* background: rgb(220, 242, 220); */
+  /* background: color-mix(
+    black 5%, 
+    brown 40%, 
+    chocolate 10%,  
+    saddlebrown 40%, 
+    sandybrown 30%, 
+    olive 40%, 
+    olivedrab 70%, 
+    dodgerblue 30%, 
+    deepskyblue 10%,
+    cornflowerblue,
+    aliceblue,
+    midnightblue
+  ); */
+}

@@ -1,0 +1,38 @@
+.productsusecases {}
+
+.usecases {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    font: 2rem var(--archivo-narrow);
+    color: var(--text-secondary);
+}
+
+.usecasestitle {
+    color: var(--text-primary);
+    font: 2.5rem var(--archivo-narrow);
+    margin: 0;
+}
+
+.usecaseslist {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.usecase {
+    flex: 1 1 33%;
+    height: 320px;
+    border: 4px double white;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    background: var(--primary);
+    padding: 16px;
+}

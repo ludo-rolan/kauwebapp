@@ -1,4 +1,24 @@
-.app {
-    max-width: 100%;
-    margin-inline: 8px;
+.appsections {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-inline: 15%;
+}
+
+.pagesection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.sectiontitle {
+    font: 1.5rem var(--archivo-narrow);
+    width: 10%;
+}
+
+.sectiondivider {
+    width: 100%;
+    height: 1px;
+    background-color: var(--primary);
 }

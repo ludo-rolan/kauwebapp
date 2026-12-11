@@ -1,0 +1,133 @@
+.productsoverview {}
+
+.mainproduct {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-inline: 32px;
+}
+
+.pagesection {}
+
+.ptitle {
+    color: var(--ads);
+    font: 4rem var(--archivo-narrow);
+}
+
+.pdesc {
+    color: var(--text-primary);
+    font: 2rem var(--archivo-narrow);
+    text-align: justify;
+}
+
+.pimg {}
+
+/*
+*
+*   =   products carousel styles
+*
+*/
+.overviewgroup {
+    padding-inline: 16px;
+}
+
+.overviewgroup:hover .productsoverviewcarousel {
+    animation-play-state: paused;
+}
+
+.productsoverviewcarousel {
+    display: flex;
+    width: 100;
+    height: var(--carousel-md);
+    padding-inline: 20px;
+    /* gap: 4vw; */
+
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+
+    anchor-name: --productsoverviewcarousel;
+
+    scroll-marker-group: after;
+}
+
+.productsoverviewcarousel::scroll-marker-group {
+    position: absolute;
+    position-anchor: --productsoverviewcarousel;
+    top: calc(anchor(bottom) - 70px);
+    justify-self: center;
+
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+}
+
+.productsoverviewcarousel::scroll-button(*) {
+    border: 0;
+    font-size: 2rem;
+    background: none;
+    color: black;
+    opacity: .7;
+    cursor: pointer;
+
+    position: absolute;
+    position-anchor: --productsoverviewcarousel;
+}
+
+.productsoverviewcarousel::scroll-button(*):hover,
+.productsoverviewcarousel::scroll-button(*):focus {
+    opacity: 1;
+}
+
+.productsoverviewcarousel::scroll-button(*):active {
+    translate: 1px 1px;
+}
+
+.productsoverviewcarousel::scroll-button(*):disabled {
+    opacity: .2;
+    cursor: unset;
+}
+
+.productsoverviewcarousel::scroll-button(left) {
+    content: '◀' / 'Previous';
+    top: calc(anchor(top) + var(--carousel-md)/2);
+    left: calc(anchor(left) + 12px);
+}
+
+.productsoverviewcarousel::scroll-button(right) {
+    content: '▶' / 'Next';
+    top: calc(anchor(top) + 11px + var(--carousel-md)/2);
+    right: calc(anchor(right) + 14px);
+}
+
+.carouselproduct {
+    list-style-type: none;
+    border-radius: 16px;
+    padding: 20px;
+
+    flex: 0 0 0 100%;
+
+    scroll-snap-align: center;
+}
+
+.carouselproduct:nth-child(even) {}
+
+.carouselproduct::scroll-marker {
+    content: attr(data-accName);
+    width: 16px;
+    height: 16px;
+    background-color: transparent;
+    border: 2px solid black;
+    border-radius: 50%;
+    overflow: hidden;
+    text-indent: 16px;
+}
+
+.carouselproduct::scroll-marker:target-current {
+    background-color: black;
+}
+
+.farmimg {
+    border-radius: 16px;
+    height: 100%;
+}

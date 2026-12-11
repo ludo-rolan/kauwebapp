@@ -1,0 +1,31 @@
+.productsgroup {
+    font-family: var(--archivo-narrow);
+    color: var(--text-secondary);
+}
+
+.diseasesdection,
+.recommandations,
+.reports {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 16px;
+}
+
+.diseasesdetectiontitle,
+.recommandationstitle,
+.reportstitle {
+    margin-inline: 16px;
+}
+
+.detectionsteps,
+.recommandationssyntax,
+.reportsformat {
+    width: 100%;
+    height: 640px;
+    background: rgba(255, 255, 255, 0.2);
+    margin-inline: 16px;
+    border-radius: 16px;
+}

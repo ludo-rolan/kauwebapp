@@ -1,0 +1,117 @@
+.navmodal {
+  background: black;
+  position: fixed;
+  inset: 48px 0 0 0;
+  z-index: 100;
+  animation: opennavmodal 1s linear;
+  overflow: scroll;
+  scroll-behavior: smooth;
+}
+
+/* [popover]:popover-open {
+  display: absolute;
+  inset: 48px 0 0 0;
+  width: 100%;
+  height: 94vh;
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+[popover] {
+  font-size: 1.2rem;
+  padding: 10px;
+
+  opacity: 0;
+  transform: scaleX(0);
+
+  transition: 
+    opacity 0.7s,
+    transform 0.7s,
+    overlay 0.7s allow-discrete,
+    display 0.7s allow-discrete;
+}
+
+@starting-style {
+  [popover]:popover-open {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+}
+
+[popover]::backdrop {
+  background-color: transparent;
+  transition:
+    overlay 0.7s allow-discrete,
+    display 0.7s allow-discrete,
+    background-color 0.7s;
+}
+
+[popover]:popover-open::backdrop {
+  background-color: rgb(0 0 0 / 25%);
+}
+
+@starting-style {
+  [popover]:popover-open::backdrop {
+    background-color: transparent;
+  }
+} */
+
+@keyframes opennavmodal {
+  0% {
+    background: rgb(40, 40, 40);
+  }
+
+  100% {
+    background: black;
+  }
+}
+
+.menu {
+  font: 2rem var(--archivo-narrow);
+}
+
+.navlist {
+  list-style-type: none;
+  padding: 0;
+}
+
+.navcontainer {
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.navcontainer:hover {
+  background: rgb(24, 24, 24);
+}
+
+.navitem {
+  text-decoration: none;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+}
+
+.navitem.active {
+  color: var(--primary);
+}
+
+.navitem.active:hover {
+  border-bottom: transparent;
+}
+
+.navitem.pending {
+  animation: pulse 1s infinite;
+}
+
+.navitem.transitioning {
+  /* css transition is running */
+}
+
+@media screen and (max-width: 430px) {
+  .navmodal {
+    inset: 36px 0 0 0;
+  }
+
+  .menu {
+    font: 1rem var(--archivo-narrow);
+  }
+}

@@ -3,37 +3,21 @@
     gap: 16px;
     align-items: center;
     justify-content: center;
-    width: 100%;
 }
 
 .social {
-    background: var(--primary);
-    color: white;
-    padding: 8px 16px;
-    border-radius: 16px;
-}
-
-a {
     text-decoration: none;
     color: var(--text-secondary);
-    font-family: var(--archivo-narrow);
-    border: 1px solid transparent;
+    font-size: 24px;
+    padding: 0;
+    border: none;
 }
 
-/* NavLink style: start*/
-a.active {
-  color: white;
+.linkedinlogo,
+.facebooklogo,
+.xlogo,
+.redditlogo {
+    width: 24px;
+    height: 24px;
+    border-radius: 100%;
 }
-
-a.active:hover {
-  border-bottom: transparent;
-}
-
-a.pending {
-  animation: pulse 1s infinite;
-}
-
-a.transitioning {
-  /* css transition is running */
-}
-/* NavLink style: stop*/

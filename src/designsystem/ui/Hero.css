@@ -1,16 +1,110 @@
 .hero {
-    background: linear-gradient(to top right, var(--secondary), var(--primary));
-    color: white;
-    padding: 16px;
+    color: var(--text-secondary);
     font-family: var(--archivo-narrow);
+    width: 100vw;
+    height: 100vh;
 }
 
-.hero-title {
-    font-size: var(--title);
-    margin: 0;
+.heroimg {
+    width: 100%;
+    height: 100%;
+    opacity: 0.2;
+    margin-top: 304px;
+    /* clip-path: path( */
+        /* "M 288 0 L 1152 0 C 1536 0 1536 0 1536 167.6096 C 1536 251.4144 1536 251.4144 1824 251.4144 C 1920 251.4144 1920 251.4144 1920 419.0241 L 1920 1340.877 C 1920 1424.6819 1920 1424.6819 1440 1424.6819 L 288 1424.6819 C 0 1424.6819 0 1424.6819 0 1173.2674 L 0 419.0241 C 0 0 0 0 192 0 Z" */
+        /* "M 150 0 L 600 0 C 800 0 800 0 800 100 C 800 150 800 150 950 150 C 1000 150 1000 150 1000 250 L 1000 800 C 1000 850 1000 850 750 850 L 150 850 C 0 850 0 850 0 700 L 0 250 C 0 0 0 0 100 0 Z" */
+    /* ); */
+    /* background: radial-gradient(
+        circle at 50% 100%,
+        black 10%,
+        yellowgreen 90%
+    ); */
+
+    /* animation: animatebg 10s ease-in-out infinite reverse paused; */
 }
 
-.hero-action {
+@keyframes animatebg {
+    0% {
+        background: radial-gradient(
+            circle at 50% 100%,
+            black 10%,
+            green 90%
+        );
+    }
+
+    100% {
+        background: radial-gradient(
+            circle at 50% 100%,
+            black 10%,
+            green 90%
+        );
+    }
+}
+
+.herocontent {
+    position: absolute;
+    inset: 0;
+    margin-top: 112px;
+}
+
+.herocontentgroup {
+    position: absolute;
+    inset: 20%;
+    font-size: 2.5rem;
+    padding-top: 108px;
+}
+
+.herotitle, .herodesc {
+    color: var(--primary);
+}
+
+.herotitle {
+    text-align: center;
+    background-color: var(--tertiary);
+    border-radius: 15px;
+    font-size: 1.5rem;
+    width: fit-content;
+    padding: 32px;
+    opacity: 0.6;
+}
+
+.motto {
     display: flex;
-    justify-content: end;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    opacity: 1;
+}
+
+.verifiedbadge {
+    baseline-shift: 12px;
+}
+
+.herodesc {
+    font-weight: bold;
+}
+
+.heroaction {
+    position: absolute;
+    right: 0;
+    bottom: -80px;
+}
+
+.cto {
+    font-size: 1.5rem;
+    background: var(--primary);
+    color: var(--secondary);
+}
+
+.cto:hover {
+    opacity: 0.85;
+}
+
+@media screen and (max-width: 1024px) {
+    .heroimg {
+        clip-path: path(
+            "M 141.75 0 L 567 0 C 756 0 756 0 756 125.685 C 756 188.5275 756 188.5275 897.75 188.5275 C 945 188.5275 945 188.5275 945 314.2125 L 945 1005.48 C 945 1068.3225 945 1068.3225 708.75 1068.3225 L 141.75 1068.3225 C 0 1068.3225 0 1068.3225 0 879.795 L 0 314.2125 C 0 0 0 0 94.5 0 Z"
+        );
+    }
 }

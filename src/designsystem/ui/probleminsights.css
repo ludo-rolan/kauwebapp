@@ -1,0 +1,123 @@
+.insightssection {
+    font: 2rem var(--archivo-narrow);
+}
+
+.insights {
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.supportedplantsgroup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.supportedplantstitle {
+    font: 2.5rem var(--archivo-narrow);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.plantslist {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.plant,
+.supportedplant {
+    flex: 1 1 33%;
+    height: 232px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plant {
+    padding: 24px;
+}
+
+.supportedplant {
+    border: 1px double var(--secondary);
+}
+
+.probleminsights{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 16px;
+    background: var(--lighter-bg);
+    border-radius: 16px;
+    padding: 8px;
+    color: var(--text-primary);
+}
+
+.probleminsightsgroup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    background: var(--light-bg);
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.insightsgroup {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 240px;
+    border-radius: 16px;
+    background: var(--lighter-bg);
+}
+
+.insight {
+    flex: 1 1 20%;
+    border: 1px dotted var(--primary);
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    margin: 8px;
+}
+
+.diseasesspreadgroup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    background: var(--light-bg);
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.diseasesspreadfigures {
+}
+
+.diseasesspreadelements {
+    width: 100%;
+    height: 240px;
+    border-radius: 16px;
+}
+
+@media screen and (max-width: 1024px) {
+    .plantslist {
+        display: block;
+    }
+
+    .plant,
+    .supportedplant {
+    }
+}
