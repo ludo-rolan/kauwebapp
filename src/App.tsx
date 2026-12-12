@@ -1,5 +1,6 @@
 import './App.css'
 import Hero from './designsystem/ui/Hero'
+import PhotoCollection from './designsystem/ui/PhotoCollection'
 import ProductsOverview from './designsystem/ui/ProductsOverview'
 import ProductsUseCases from './designsystem/ui/ProductsUseCases'
 import ProblemInsights from './designsystem/ui/ProblemInsights'
@@ -10,6 +11,7 @@ function App() {
   return (
     <div className='app'>
       <Hero />
+      <PhotoCollection />
       <div className="appsections">
         <div className="pagesection">
           <h6 className="sectiontitle">Overview</h6><div className="sectiondivider"></div>

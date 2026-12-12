@@ -1,19 +1,15 @@
-import React from 'react';
 import './probleminsights.css';
-import Button from '../components/Button';
-import { useNavigate } from 'react-router';
 import SupportedPlantOlive from '../../assets/images/olive1.jpeg';
-import SupportedPlantTomato from '../../assets/images/olive53.jpg';
+import SupportedPlantTomato from '../../assets/images/tomatoTuta.jpeg';
 import SupportedPlantPotato from '../../assets/images/olive52.jpg';
 
 const ProblemInsights = () => {
-    const navigate = useNavigate();
 
     return (
         <section className='insightssection'>
             <div className='insights'>
                 <div className='supportedplantsgroup'>
-                    <p className='supportedplantstitle'>Supported Plants</p>
+                    <p className='supportedplantstitle'>Supported Crops</p>
                     <ul className="plantslist">
                         <li className="plant"><img src={SupportedPlantOlive} alt="olive image" className='supportedplant' /></li>
                         <li className="plant"><img src={SupportedPlantTomato} alt="tomato image" className='supportedplant' /></li>

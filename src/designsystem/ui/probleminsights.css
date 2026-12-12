@@ -103,8 +103,7 @@
     padding: 8px;
 }
 
-.diseasesspreadfigures {
-}
+/* .diseasesspreadfigures {} */
 
 .diseasesspreadelements {
     width: 100%;
@@ -117,7 +116,5 @@
         display: block;
     }
 
-    .plant,
-    .supportedplant {
-    }
+    /* .plant, .supportedplant {} */
 }

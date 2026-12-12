@@ -1,19 +1,15 @@
-import React from 'react';
 import './productsusecases.css';
-import Button from '../components/Button';
-import { useNavigate } from 'react-router';
 
 const ProductsUseCases = () => {
-    const navigate = useNavigate();
 
     return (
         <section className='productsusecases'>
             <div className='usecases'>
                 <p className='usecasestitle'>Products Use Cases</p>
                 <ul className='usecaseslist'>
-                    <li className='usecase'>Detect disease on a plant</li>
-                    <li className='usecase'>Get treatment recommandation with application quantity</li>
-                    <li className='usecase'>Receive disease threats alerts</li>
+                    <li className='usecase'>Disease detection on supported crops</li>
+                    <li className='usecase'>Treatment recommandation with dosage</li>
+                    <li className='usecase'>Disease threats notifications</li>
                 </ul>
             </div>
         </section>

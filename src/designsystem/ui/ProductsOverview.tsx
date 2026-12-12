@@ -1,6 +1,4 @@
-import React from 'react';
 import './productsoverview.css';
-import { useNavigate } from 'react-router';
 import img1 from '../../assets/images/farmimages/IMG-20230404-WA0000.jpeg';
 import img2 from '../../assets/images/farmimages/IMG-20230404-WA0007.jpg';
 import img3 from '../../assets/images/farmimages/IMG-20230404-WA0008.jpg';
@@ -10,8 +8,6 @@ import img6 from '../../assets/images/farmimages/IMG-20230404-WA0011.jpg';
 import img7 from '../../assets/images/farmimages/IMG-20230404-WA0013.jpg';
 
 const ProductsOverview = () => {
-
-    const navigate = useNavigate()
 
     return (
         <section className='productsoverview'>

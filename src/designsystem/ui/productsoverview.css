@@ -1,4 +1,4 @@
-.productsoverview {}
+/* .productsoverview {} */
 
 .mainproduct {
     display: flex;
@@ -7,7 +7,7 @@
     padding-inline: 32px;
 }
 
-.pagesection {}
+/* .pagesection {} */
 
 .ptitle {
     color: var(--ads);
@@ -20,7 +20,7 @@
     text-align: justify;
 }
 
-.pimg {}
+/* .pimg {} */
 
 /*
 *
@@ -110,7 +110,7 @@
     scroll-snap-align: center;
 }
 
-.carouselproduct:nth-child(even) {}
+/* .carouselproduct:nth-child(even) {} */
 
 .carouselproduct::scroll-marker {
     content: attr(data-accName);

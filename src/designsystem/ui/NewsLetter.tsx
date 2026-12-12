@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './newsletter.css';
 import TextInput from '../components/TextInput';
 import { Form, useNavigate } from 'react-router';
@@ -31,8 +31,8 @@ const NewsLetter = () => {
                             <Button
                                 type='submit'
                                 text='Subscribe'
-                                className=''
-                                onClick={() => { }} />
+                                className='newsletterbutton'
+                                onClick={() => { setNewsLetterEmail("") }} />
                         </div>
                     </div>
                 </div>

@@ -29,6 +29,10 @@
     outline: none;
 }
 
+.newsletterbutton {
+    border-radius: 32px !important;
+}
+
 @media screen and (max-width: 430px) {
     .newsletter {
         display: block;
