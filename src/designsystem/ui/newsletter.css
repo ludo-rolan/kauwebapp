@@ -33,12 +33,30 @@
     border-radius: 32px !important;
 }
 
-@media screen and (max-width: 430px) {
+@media (max-width: 767px) {
     .newsletter {
         display: block;
+        padding: 32px 20px;
     }
 
-    .newsletter-form {
-        display: block;
+    .newsletter-form,
+    .newslettergroup {
+        display: grid;
+        gap: 12px;
+    }
+
+    .newsletter-text {
+        margin: 0 0 8px;
+    }
+
+    .newsletter-title {
+        margin: 0;
+        font-size: 1.1rem;
+    }
+
+    .newsletter-email,
+    .textinput,
+    .newsletterbutton {
+        width: 100%;
     }
 }

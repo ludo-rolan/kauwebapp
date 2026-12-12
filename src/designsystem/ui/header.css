@@ -20,8 +20,12 @@
     color: var(--text-primary);
 }
 
-@media screen and (max-width: 430px) {
-    .header {
-        padding-inline: 8px;
+@media (max-width: 767px) {
+    .header { width: 100%; }
+
+    .ads {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+        line-height: 1.25;
     }
 }

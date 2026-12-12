@@ -1,18 +1,21 @@
 .navgroup {
-  position: fixed;
-  left: 0;
-  right: 0;
+  position: relative;
   z-index: 100;
 }
 
 .navbar {
   background-color: #012114;
-  font: 1.5rem var(--archivo-narrow);
-  padding-inline: 10px;
+  font: 1rem var(--archivo-narrow);
+  padding: 8px 16px;
 }
 
-.menu, .logogroup, .menucontainer, .menulist, .menuitem, .toolsgroup,
-.brand {
+.brand,
+.logogroup,
+.menu,
+.menucontainer,
+.menulist,
+.menuitem,
+.toolsgroup {
   display: flex;
   align-items: center;
   font-size: medium;
@@ -20,9 +23,18 @@
 
 .brand {
   justify-content: space-between;
-  padding-top: 16px;
+  min-height: 48px;
   color: var(--text-secondary);
+}
+
+.logogroup {
+  gap: 6px;
   cursor: pointer;
+}
+
+.enterpriselogo {
+  width: 44px;
+  height: 40px;
 }
 
 .enterprisename {
@@ -30,10 +42,26 @@
   color: #55b590;
 }
 
-.socialmedia {}
-
+.socialmedia,
 .menu {
-  justify-content: space-between;
+  display: none;
+}
+
+.menutoggle {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menutoggle img {
+  width: 22px;
+  height: 22px;
 }
 
 .menucontainer {
@@ -70,14 +98,30 @@
   margin-left: 8px;
 }
 
-@media screen and (max-width: 430px) {
-  .closeimage {
-    width: 12px;
-    height: 9px;
+@media (min-width: 768px) {
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: clamp(24px, 4vw, 64px);
   }
 
-  .menuimage {
-    width: 17px;
-    height: auto;
+  .brand { gap: 24px; }
+  .socialmedia { display: block; }
+  .menutoggle { display: none; }
+
+  .menu {
+    display: flex;
+    justify-content: space-between;
   }
+
+  .menulist { gap: clamp(12px, 2vw, 24px); }
+
+  .menuitem .navitem {
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+
+  .menuitem .navitem.active { color: #55b590; }
+  .toolsgroup { display: none; }
 }

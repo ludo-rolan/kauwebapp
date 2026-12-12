@@ -13,31 +13,31 @@ const ProductsOverview = () => {
         <section className='productsoverview'>
             <div className='overviewgroup'>
                 <ul className="productsoverviewcarousel">
-                    <li data-accName="Item 1" className='carouselproduct'>
+                    <li data-accname="Item 1" className='carouselproduct'>
                         {/* <h2>Page 1</h2> */}
                         <img src={img1} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 2" className='carouselproduct'>
+                    <li data-accname="Item 2" className='carouselproduct'>
                         {/* <h2>Page 2</h2> */}
                         <img src={img2} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 3" className='carouselproduct'>
+                    <li data-accname="Item 3" className='carouselproduct'>
                         {/* <h2>Page 3</h2> */}
                         <img src={img3} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 4" className='carouselproduct'>
+                    <li data-accname="Item 4" className='carouselproduct'>
                         {/* <h2>Page 4</h2> */}
                         <img src={img4} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 5" className='carouselproduct'>
+                    <li data-accname="Item 5" className='carouselproduct'>
                         {/* <h2>Page 5</h2> */}
                         <img src={img5} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 6" className='carouselproduct'>
+                    <li data-accname="Item 6" className='carouselproduct'>
                         {/* <h2>Page 6</h2> */}
                         <img src={img6} className='farmimg' alt="Farm Image" />
                     </li>
-                    <li data-accName="Item 7" className='carouselproduct'>
+                    <li data-accname="Item 7" className='carouselproduct'>
                         {/* <h2>Page 7</h2> */}
                         <img src={img7} className='farmimg' alt="Farm Image" />
                     </li>

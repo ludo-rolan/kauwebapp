@@ -1,4 +1,5 @@
 import { useEffect, useState, type ChangeEvent } from 'react';
+import { v4 as uuidv4 } from 'uuid';
 import './photo-collection.css';
 
 const DATABASE_NAME = 'kauwebapp-photo-collection';
@@ -146,10 +147,11 @@ function PhotoCollection() {
 
         setIsSaving(true);
         let savedCount = 0;
+        const id = uuidv4();
         try {
             for (const file of validFiles) {
                 const photo: StoredPhoto = {
-                    id: crypto.randomUUID(),
+                    id: id,
                     name: file.name,
                     createdAt: Date.now(),
                     blob: file,

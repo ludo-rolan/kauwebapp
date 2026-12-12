@@ -1,5 +1,5 @@
 .insightssection {
-    font: 2rem var(--archivo-narrow);
+    font: clamp(1.1rem, 4.5vw, 2rem) var(--archivo-narrow);
 }
 
 .insights {
@@ -24,16 +24,15 @@
 .plantslist {
     list-style-type: none;
     padding: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 12px;
 }
 
 .plant,
 .supportedplant {
-    flex: 1 1 33%;
-    height: 232px;
+    height: 220px;
     border-radius: 16px;
     display: flex;
     align-items: center;
@@ -45,13 +44,14 @@
 }
 
 .supportedplant {
+    width: 100%;
+    object-fit: cover;
     border: 1px double var(--secondary);
 }
 
 .probleminsights{
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 16px;
     background: var(--lighter-bg);
     border-radius: 16px;
@@ -60,11 +60,11 @@
 }
 
 .probleminsightsgroup {
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 50%;
     background: var(--light-bg);
     border-radius: 16px;
     padding: 8px;
@@ -93,11 +93,11 @@
 }
 
 .diseasesspreadgroup {
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 50%;
     background: var(--light-bg);
     border-radius: 16px;
     padding: 8px;
@@ -111,10 +111,16 @@
     border-radius: 16px;
 }
 
-@media screen and (max-width: 1024px) {
+@media (min-width: 768px) {
     .plantslist {
-        display: block;
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    /* .plant, .supportedplant {} */
+    .probleminsights {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .plant {
+        height: 232px;
+    }
 }

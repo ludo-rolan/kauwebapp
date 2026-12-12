@@ -4,7 +4,6 @@ import PhotoCollection from './designsystem/ui/PhotoCollection'
 import ProductsOverview from './designsystem/ui/ProductsOverview'
 import ProductsUseCases from './designsystem/ui/ProductsUseCases'
 import ProblemInsights from './designsystem/ui/ProblemInsights'
-import TrustedBy from './designsystem/ui/TrustedBy'
 
 function App() {
 

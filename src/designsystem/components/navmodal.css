@@ -1,7 +1,7 @@
 .navmodal {
-  background: black;
+  background: #071c13;
   position: fixed;
-  inset: 48px 0 0 0;
+  inset: 96px 0 0 0;
   z-index: 100;
   animation: opennavmodal 1s linear;
   overflow: scroll;
@@ -66,18 +66,29 @@
   }
 }
 
-.menu {
-  font: 2rem var(--archivo-narrow);
+.navmodalcontent {
+  height: 100%;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.navmodal .menu {
+  display: block;
+  font: 1.35rem var(--archivo-narrow);
 }
 
 .navlist {
+  display: grid;
+  gap: 6px;
+  margin: 0;
   list-style-type: none;
   padding: 0;
 }
 
 .navcontainer {
+  border-bottom: 1px solid rgba(255,255,255,.12);
   border-radius: 4px;
-  padding: 8px;
+  padding: 14px 10px;
 }
 
 .navcontainer:hover {
@@ -106,12 +117,8 @@
   /* css transition is running */
 }
 
-@media screen and (max-width: 430px) {
+@media (min-width: 768px) {
   .navmodal {
-    inset: 36px 0 0 0;
-  }
-
-  .menu {
-    font: 1rem var(--archivo-narrow);
+    display: none;
   }
 }

@@ -1,9 +1,9 @@
-import React from 'react';
+import { useState } from 'react';
 import './textinput.css';
 
 const TextInput = (props: { name: string, placeholder: string, className: string }) => {
     const { name, placeholder, className } = props
-    const [text, setText] = React.useState('');
+    const [text, setText] = useState('');
 
     return (
         <div>

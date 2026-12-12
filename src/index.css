@@ -52,7 +52,19 @@
   }
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
   padding: 0;
   margin: 0;
   /* background-color: black; */

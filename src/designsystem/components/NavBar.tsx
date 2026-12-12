@@ -1,18 +1,21 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import "./navbar.css";
-import Button from './Button';
-import { Link, NavLink, useNavigate } from 'react-router';
+import { NavLink, useNavigate } from 'react-router';
 import enterpriseLogo from '../../assets/images/KotyledonLogoNoBackground.svg';
 import chevronDown from '../../assets/images/chevrondown.svg';
 import moonNight from '../../assets/images/moon.svg';
 import sunDay from '../../assets/images/sun.svg';
 import closeImg from '../../assets/images/close.svg';
+import menuImg from '../../assets/images/menu.svg';
 import NavModal from './NavModal';
 
 const NavBar = () => {
 
     const navigate = useNavigate()
     const [isDay, setIsDay] = useState(false);
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+    const closeMenu = () => setIsMenuOpen(false);
 
     return (
         <div className='navgroup'>
@@ -25,6 +28,16 @@ const NavBar = () => {
                     <div className="socialmedia">
                         <em>Follow Us</em>
                     </div>
+                    <button
+                        type="button"
+                        className="menutoggle"
+                        aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                        aria-expanded={isMenuOpen}
+                        aria-controls="navmodalpopover"
+                        onClick={() => setIsMenuOpen((open) => !open)}
+                    >
+                        <img src={isMenuOpen ? closeImg : menuImg} alt="" />
+                    </button>
                 </div>
                 <div className="menu">
                     <div className='menucontainer'>
@@ -49,6 +62,7 @@ const NavBar = () => {
                     </div>
                 </div>
             </div>
+            <NavModal isOpened={isMenuOpen} onClose={closeMenu} />
         </div>
     );
 }

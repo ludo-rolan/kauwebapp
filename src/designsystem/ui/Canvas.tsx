@@ -1,13 +1,14 @@
 'use client';
 
-import React, { useEffect, useLayoutEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import './canvas.css';
 
 export default function DrawRectangle () {
-    const ref = useRef(null);
+    const ref = useRef<HTMLCanvasElement>(null);
     useLayoutEffect(() => {
         const canvas = ref!.current;
         const ctx = canvas!.getContext("2d");
+        if (!ctx) return;
         ctx.reset();
         ctx.beginPath();
         ctx.fillStyle = 'yellowgreen';

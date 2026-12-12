@@ -1,3 +1,8 @@
+.products {
+    min-height: 70vh;
+    padding: 96px 16px 32px;
+}
+
 .productsgroup {
     font-family: var(--archivo-narrow);
     color: var(--text-secondary);
@@ -24,7 +29,7 @@
 .recommandationssyntax,
 .reportsformat {
     width: 100%;
-    height: 640px;
+    height: clamp(360px, 90vw, 640px);
     background: rgba(255, 255, 255, 0.2);
     margin-inline: 16px;
     border-radius: 16px;

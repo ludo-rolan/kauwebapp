@@ -4,19 +4,19 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-inline: 32px;
+    padding-inline: 16px;
 }
 
 /* .pagesection {} */
 
 .ptitle {
     color: var(--ads);
-    font: 4rem var(--archivo-narrow);
+    font: clamp(2.25rem, 10vw, 4rem) var(--archivo-narrow);
 }
 
 .pdesc {
     color: var(--text-primary);
-    font: 2rem var(--archivo-narrow);
+    font: clamp(1.15rem, 4.5vw, 2rem) var(--archivo-narrow);
     text-align: justify;
 }
 
@@ -38,8 +38,8 @@
 .productsoverviewcarousel {
     display: flex;
     width: 100;
-    height: var(--carousel-md);
-    padding-inline: 20px;
+    height: clamp(280px, 70vw, 420px);
+    padding-inline: 0;
     /* gap: 4vw; */
 
     overflow-x: scroll;
@@ -105,7 +105,7 @@
     border-radius: 16px;
     padding: 20px;
 
-    flex: 0 0 0 100%;
+    flex: 0 0 86%;
 
     scroll-snap-align: center;
 }
@@ -128,6 +128,14 @@
 }
 
 .farmimg {
+    width: 100%;
     border-radius: 16px;
     height: 100%;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+    .mainproduct { padding-inline: 32px; }
+    .carouselproduct { flex-basis: 70%; }
+    .productsoverviewcarousel { height: var(--carousel-md); }
 }

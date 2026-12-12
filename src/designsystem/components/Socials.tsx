@@ -1,4 +1,3 @@
-import React from 'react';
 import './socials.css';
 import { Link } from 'react-router';
 import LinkedInLogo from '../../assets/images/linkedin_logo.png';

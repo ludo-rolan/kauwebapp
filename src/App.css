@@ -1,8 +1,9 @@
 .appsections {
     display: flex;
+    width: 100%;
     flex-direction: column;
     justify-content: center;
-    margin-inline: 15%;
+    padding-inline: 16px;
 }
 
 .pagesection {
@@ -13,12 +14,26 @@
 }
 
 .sectiontitle {
-    font: 1.5rem var(--archivo-narrow);
-    width: 10%;
+    flex: 0 0 auto;
+    margin-right: 12px;
+    font: 1.15rem var(--archivo-narrow);
 }
 
 .sectiondivider {
     width: 100%;
     height: 1px;
     background-color: var(--primary);
+}
+
+@media (min-width: 768px) {
+    .appsections {
+        width: min(1180px, 82%);
+        margin-inline: auto;
+        padding-inline: 0;
+    }
+
+    .sectiontitle {
+        margin-right: 16px;
+        font-size: 1.5rem;
+    }
 }

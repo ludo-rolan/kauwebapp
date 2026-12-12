@@ -1,4 +1,3 @@
-import React from 'react';
 import './footer.css';
 import NewsLetter from './NewsLetter';
 import Socials from '../components/Socials';

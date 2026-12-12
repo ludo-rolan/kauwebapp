@@ -1,4 +1,15 @@
 .layout {
-    /* width: 100%;
-    height: auto; */
+    min-height: 100vh;
+}
+
+.layout > main,
+.layout > div:not(.header):not(.footer):not(.app) {
+    padding-top: 112px;
+}
+
+@media (min-width: 768px) {
+    .layout > main,
+    .layout > div:not(.header):not(.footer):not(.app) {
+        padding-top: 128px;
+    }
 }

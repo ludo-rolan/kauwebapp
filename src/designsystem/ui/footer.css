@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   font-family: var(--archivo-narrow);
-  margin-top: 104px;
+  margin-top: 64px;
 }
 
 .footer-content {
@@ -63,23 +63,35 @@
   /* css transition is running */
 }
 
-@media screen and (max-width: 430px) {
-  .legals {
-    display: block;
-  }
+@media (max-width: 767px) {
+  .footer-content { margin-inline: 20px; }
 
-  .services {
-    display: block;
-  }
-
+  .legals,
+  .legalsection,
+  .services,
   .policies {
-    display: block;
-    text-align: right;
+    display: grid;
+  }
+
+  .legals {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .legalsection {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
   }
+
+  .services,
+  .policies {
+    align-items: start;
+    gap: 4px;
+  }
+
+  .policies { text-align: right; }
+}
+
+@media (min-width: 768px) {
+  .footer { margin-top: 104px; }
 }

@@ -1,12 +1,15 @@
-import React from 'react';
-import { Link, NavLink, useNavigate } from 'react-router';
+import { NavLink, useNavigate } from 'react-router';
 import './navmodal.css';
-import Button from './Button';
 
-const NavModal = (props: { isOpened: boolean }) => {
+const NavModal = (props: { isOpened: boolean; onClose: () => void }) => {
 
     const navigate = useNavigate();
-    const { isOpened } = props;
+    const { isOpened, onClose } = props;
+
+    const navigateTo = (path: string) => {
+        onClose();
+        navigate(path, { replace: true });
+    };
 
     return isOpened ?
         <nav className='navmodal' id='navmodalpopover'>
@@ -14,9 +17,14 @@ const NavModal = (props: { isOpened: boolean }) => {
                 <div className='nav'>
                     <div className='menu'>
                         <ul className='navlist'>
-                            <li className='navcontainer' onClick={() => navigate('/products', { replace: true })}><NavLink to="/products" className='navitem'>Products</NavLink></li>
-                            <li className='navcontainer' onClick={() => navigate('/docs', { replace: true })}><NavLink to="/docs" className='navitem'>Docs</NavLink></li>
-                            <li className='navcontainer' onClick={() => navigate('/blog', { replace: true })}><NavLink to="/blog" className='navitem'>Blog</NavLink></li>
+                            {['Products', 'Services', 'Events', 'Docs', 'Learn', 'Blog', 'Tools'].map((item) => {
+                                const path = `/${item.toLowerCase()}`;
+                                return (
+                                    <li className='navcontainer' key={item}>
+                                        <NavLink to={path} className='navitem' onClick={() => navigateTo(path)}>{item}</NavLink>
+                                    </li>
+                                );
+                            })}
                         </ul>
                     </div>
                 </div>
